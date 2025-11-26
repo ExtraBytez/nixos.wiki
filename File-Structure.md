@@ -1,4 +1,4 @@
-# NIX\
+# NIX
 This contains configuration files like\
 `custom.nix`\
 `custom-home.nix`\
@@ -10,8 +10,8 @@ Also flake files like\
 `flake.lock`\
 As well as Importing files for better structuring like\
 `System.nix`\
-`Home.nix`\
-## Home\
+`Home.nix`
+## Home
 This contains Home-Manager config files\
 `Activations.nix` Home-Manager Activations\
 `External.nix` dotfiles that arent in `nix` format that are moved to the proper places\
@@ -20,9 +20,9 @@ This contains Home-Manager config files\
 `Programs.nix` Everything that starts out with `programs.` goes here\
 `Systemd.nix` User-Level Systemd services\
 `Theme.nix` GTK and QT theming\
-`XDG.nix` Everything relateing to XDG protocalls\
+`XDG.nix` Everything relateing to XDG protocalls
 
-## System\
+## System
 `Boot.nix` The boot configuration\
 `Font.nix` System-wide font settings\
 `Locale.nix` Lang settings\
@@ -33,28 +33,28 @@ This contains Home-Manager config files\
 `Services.nix` Preconfiured nixos services that i enabled\
 `Systemd.nix` System-level systemd services\
 `User.nix` System user and groups\
-`Virtualisation.nix` Docker and Qemu\
+`Virtualisation.nix` Docker and Qemu
 
-# Data\
+# Data
 External files used by Home-Manager\
 `vbg` video bgs\
 `bg` still bgs\
 `abg` non-committed bgs can be set for use in `env.nix`\
-`hyprland` scripts required for hyprland use\
+`hyprland` scripts required for hyprland use
 
 
-# Archive\
-Old files not in use anymore but kept around for future reimplementation/refrencing\
+# Archive
+Old files not in use anymore but kept around for future reimplementation/refrencing
 
-# Scripts\
-ZSH scripts used to setup the computer or for general use\
+# Scripts
+ZSH scripts used to setup the computer or for general use
 
-# README.md\
-Repo readme\
+# README.md
+Repo readme
 
-# .gitignore\
-Git ignored files/directories\
+# .gitignore
+Git ignored files/directories
 
-# install\
-Bash OS install script\
+# install
+Bash OS install script
 
