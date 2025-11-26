@@ -1,6 +1,6 @@
 This is just a System-Nixos file that does not get commited to git so go wild! heres a snippit from mine as an example
 
-```
+```nix
 { pkgs, ... }:
 {
   services.jellyfin.enable = true;
