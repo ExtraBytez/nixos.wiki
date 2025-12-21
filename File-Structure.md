@@ -45,16 +45,17 @@ External files used by Home-Manager\
 
 # Archive
 Old files not in use anymore but kept around for future reimplementation/refrencing
+currently repurposing this section
 
 # Scripts
 ZSH scripts used to setup the computer or for general use
 
 # README.md
-Repo readme
+Repo readme using the markdown file format 
 
 # .gitignore
 Git ignored files/directories
 
 # install
-Bash OS install script
+Bash OS install script not ZSH BECAUSE it had bugs 
 
